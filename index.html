@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VELORA — Modern Essentials</title>
+  <meta name="description" content="VELORA — Timeless style. Modern confidence. Entdecke unsere Spring / Summer 2025 Kollektion.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ─── HEADER ─── -->
+<header>
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      VELORA
+      <span>Modern Essentials</span>
+    </a>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="shop.html">Kollektion</a>
+      <a href="shop.html?cat=Blazers">Blazers</a>
+      <a href="shop.html?cat=Dresses">Kleider</a>
+      <a href="shop.html?cat=Accessories">Accessoires</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="cart.html" class="icon-btn">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2 3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        <span class="cart-label">Warenkorb</span>
+        <span class="cart-count" style="display:none">0</span>
+      </a>
+      <button class="menu-toggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ─── HERO ─── -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">Spring / Summer 2025 — New Collection</div>
+    <h1 class="hero-title">
+      Timeless<br>
+      <em>Style.</em>
+    </h1>
+    <p class="hero-subtitle">Minimal. Modern. Made to last. Entdecke die neue Kollektion.</p>
+    <div style="display:flex;gap:16px;flex-wrap:wrap">
+      <a href="shop.html" class="btn btn-light">Kollektion entdecken</a>
+      <a href="shop.html?cat=new" class="btn btn-outline">New Arrivals</a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── MARQUEE ─── -->
+<div class="marquee-strip">
+  <div class="marquee-inner">
+    <span>Free shipping from €150</span><span class="dot">·</span>
+    <span>Spring / Summer 2025</span><span class="dot">·</span>
+    <span>Timeless Style</span><span class="dot">·</span>
+    <span>Modern Confidence</span><span class="dot">·</span>
+    <span>Made to Last</span><span class="dot">·</span>
+    <span>Free Returns</span><span class="dot">·</span>
+    <span>Free shipping from €150</span><span class="dot">·</span>
+    <span>Spring / Summer 2025</span><span class="dot">·</span>
+    <span>Timeless Style</span><span class="dot">·</span>
+    <span>Modern Confidence</span><span class="dot">·</span>
+    <span>Made to Last</span><span class="dot">·</span>
+    <span>Free Returns</span><span class="dot">·</span>
+  </div>
+</div>
+
+<!-- ─── FEATURED PRODUCTS ─── -->
+<div style="background:var(--cream)">
+  <div class="section">
+    <div class="products-header">
+      <div>
+        <div class="section-eyebrow">Aktuelle Saison</div>
+        <h2 class="section-title" style="margin-bottom:0">Ausgewählte <em>Stücke</em></h2>
+      </div>
+      <a href="shop.html" class="btn btn-dark" style="align-self:flex-end">Alle ansehen</a>
+    </div>
+    <div class="product-grid" id="featuredGrid"></div>
+  </div>
+</div>
+
+<!-- ─── EDITORIAL ─── -->
+<section class="editorial">
+  <div class="editorial-inner">
+    <div class="editorial-img" style="background:linear-gradient(135deg,#2d2820,#1a1512)">
+      <div style="font-family:var(--serif);font-size:120px;color:rgba(196,181,165,0.08);font-style:italic;user-select:none">V</div>
+    </div>
+    <div class="editorial-content">
+      <div class="editorial-eyebrow">Die Philosophie</div>
+      <h2 class="editorial-title">Designed for<br>Every Moment.</h2>
+      <p class="editorial-text">
+        VELORA steht für zeitlose Eleganz und modernen Minimalismus. Jedes Stück wird aus sorgfältig ausgewählten Materialien gefertigt — um Jahrzehnte zu überdauern, nicht nur eine Saison.
+      </p>
+      <a href="shop.html" class="btn btn-light">Kollektion ansehen</a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── CATEGORIES ─── -->
+<div style="background:var(--cream)">
+  <div class="section">
+    <div class="section-eyebrow">Entdecken</div>
+    <h2 class="section-title">Shop nach <em>Kategorie</em></h2>
+    <div class="categories-grid">
+      <a href="shop.html?cat=Blazers" class="cat-card">
+        <div class="cat-bg cat-bg-1"></div>
+        <div class="cat-overlay"></div>
+        <div class="cat-content">
+          <div class="cat-name">Blazers & Coats</div>
+          <div class="cat-count">6 Styles</div>
+        </div>
+      </a>
+      <a href="shop.html?cat=Dresses" class="cat-card">
+        <div class="cat-bg cat-bg-2"></div>
+        <div class="cat-overlay"></div>
+        <div class="cat-content">
+          <div class="cat-name">Kleider</div>
+          <div class="cat-count">4 Styles</div>
+        </div>
+      </a>
+      <a href="shop.html?cat=Tops" class="cat-card">
+        <div class="cat-bg cat-bg-3"></div>
+        <div class="cat-overlay"></div>
+        <div class="cat-content">
+          <div class="cat-name">Tops & Blouses</div>
+          <div class="cat-count">5 Styles</div>
+        </div>
+      </a>
+      <a href="shop.html?cat=Accessories" class="cat-card">
+        <div class="cat-bg cat-bg-4"></div>
+        <div class="cat-overlay"></div>
+        <div class="cat-content">
+          <div class="cat-name">Accessoires</div>
+          <div class="cat-count">8 Styles</div>
+        </div>
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- ─── BRAND VALUES ─── -->
+<section style="background:var(--black);color:var(--cream);padding:80px 40px">
+  <div style="max-width:1400px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:40px;text-align:center">
+    <div class="fade-up">
+      <div style="font-family:var(--serif);font-size:32px;font-style:italic;color:var(--warm);margin-bottom:12px">Minimal.</div>
+      <div style="font-size:12px;color:rgba(245,240,235,0.45);letter-spacing:0.1em;line-height:1.7">Jedes Detail hat einen Zweck. Kein Überfluss.</div>
+    </div>
+    <div class="fade-up">
+      <div style="font-family:var(--serif);font-size:32px;font-style:italic;color:var(--warm);margin-bottom:12px">Timeless.</div>
+      <div style="font-size:12px;color:rgba(245,240,235,0.45);letter-spacing:0.1em;line-height:1.7">Jenseits von Trends — klassische Eleganz für die moderne Frau.</div>
+    </div>
+    <div class="fade-up">
+      <div style="font-family:var(--serif);font-size:32px;font-style:italic;color:var(--warm);margin-bottom:12px">Versatile.</div>
+      <div style="font-size:12px;color:rgba(245,240,235,0.45);letter-spacing:0.1em;line-height:1.7">Von morgens bis abends, von casual bis formal.</div>
+    </div>
+    <div class="fade-up">
+      <div style="font-family:var(--serif);font-size:32px;font-style:italic;color:var(--warm);margin-bottom:12px">Confident.</div>
+      <div style="font-size:12px;color:rgba(245,240,235,0.45);letter-spacing:0.1em;line-height:1.7">Kleidung, die Haltung verleiht — ohne es zu versuchen.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── NEWSLETTER ─── -->
+<section class="newsletter">
+  <div class="section-eyebrow" style="color:rgba(15,15,15,0.4)">Newsletter</div>
+  <h2 class="newsletter-title">Sei als Erste dabei.</h2>
+  <p class="newsletter-sub">Neue Kollektionen, exklusive Angebote und Editorial-Einblicke — direkt in dein Postfach.</p>
+  <form class="newsletter-form">
+    <input class="newsletter-input" type="email" placeholder="Deine E-Mail-Adresse" required>
+    <button class="newsletter-btn" type="submit">Anmelden</button>
+  </form>
+</section>
+
+<!-- ─── FOOTER ─── -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand-name">VELORA</div>
+        <div class="footer-brand-tag">Modern Essentials</div>
+        <div class="footer-brand-desc">Timeless style for the modern woman. Designed to last decades, not seasons.</div>
+      </div>
+      <div>
+        <div class="footer-col-title">Kollektion</div>
+        <ul class="footer-links">
+          <li><a href="shop.html">Alle Produkte</a></li>
+          <li><a href="shop.html?cat=Blazers">Blazers & Coats</a></li>
+          <li><a href="shop.html?cat=Dresses">Kleider</a></li>
+          <li><a href="shop.html?cat=Tops">Tops & Blouses</a></li>
+          <li><a href="shop.html?cat=Accessories">Accessoires</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Service</div>
+        <ul class="footer-links">
+          <li><a href="#">Größentabelle</a></li>
+          <li><a href="#">Versand & Rückgabe</a></li>
+          <li><a href="#">Pflegehinweise</a></li>
+          <li><a href="#">Kontakt</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Folge uns</div>
+        <ul class="footer-links">
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Pinterest</a></li>
+          <li><a href="#">@velora.official</a></li>
+        </ul>
+        <div style="margin-top:28px;font-size:11px;color:rgba(245,240,235,0.3)">
+          VELORA.COM<br>INFO@VELORA.COM
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2025 VELORA. Alle Rechte vorbehalten.</div>
+      <div class="footer-bottom-links">
+        <a href="#">Datenschutz</a>
+        <a href="#">AGB</a>
+        <a href="#">Impressum</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
